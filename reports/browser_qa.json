@@ -1,0 +1,56 @@
+{
+  "pages": {
+    "Workforce Overview": {
+      "screenshot": "screenshots/01_workforce_overview.png",
+      "charts": 5
+    },
+    "Attrition Intelligence": {
+      "screenshot": "screenshots/02_attrition_intelligence.png",
+      "charts": 10
+    },
+    "Compensation & Performance": {
+      "screenshot": "screenshots/03_compensation_performance.png",
+      "charts": 6
+    },
+    "Retention & Career Development": {
+      "screenshot": "screenshots/04_retention_career_development.png",
+      "charts": 6
+    },
+    "HR Analytics Explorer": {
+      "screenshot": "screenshots/05_hr_analytics_explorer.png",
+      "charts": 0
+    }
+  },
+  "filters": {
+    "sales_only_expected": 446,
+    "sales_only_observed": 446,
+    "sales_attrition_expected": 92,
+    "sales_attrition_observed": 92,
+    "reset_restores_1470": true,
+    "empty_state": true
+  },
+  "downloads": [
+    "talentiq_filtered_employees.csv",
+    "segment_summary.csv"
+  ],
+  "browser_page_errors": [],
+  "streamlit_mobile_horizontal_overflow": false,
+  "echarts_explorer": {
+    "http_status": 200,
+    "canvas_count": 4,
+    "browser_page_errors": [],
+    "screenshot": "screenshots/06_javascript_workforce_explorer.png",
+    "department_filter_test": {
+      "Sales": 446,
+      "passed": true
+    },
+    "job_role_filter_test": {
+      "Sales Executive": 326,
+      "passed": true
+    }
+  },
+  "echarts_mobile_horizontal_overflow": false,
+  "browser_console_notes": [
+    "Streamlit built-in metrics configuration fetch was blocked by the restricted network. No application page exceptions occurred."
+  ]
+}

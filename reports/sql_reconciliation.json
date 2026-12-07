@@ -1,0 +1,10 @@
+{
+  "sql_file_executed": true,
+  "employees": 1470,
+  "attrition": 237,
+  "retained": 1233,
+  "attrition_rate": 0.16122448979591836,
+  "average_income": 6502.931292517007,
+  "median_income": 4919.0,
+  "python_sql_match": true
+}

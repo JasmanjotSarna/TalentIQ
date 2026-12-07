@@ -1,0 +1,6 @@
+TenureGroup,employees,leavers,attrition_pct
+0–1 year,215,75.0,34.88
+2–3 years,255,47.0,18.43
+4–5 years,306,40.0,13.07
+6–10 years,448,55.0,12.28
+10+ years,246,20.0,8.13

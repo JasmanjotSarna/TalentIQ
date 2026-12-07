@@ -1,0 +1,12 @@
+Department,JobRole,employees,average_income,median_income
+Human Resources,Manager,11,18088.636363636364,18844.0
+Human Resources,Human Resources,52,4235.75,3093.0
+Research & Development,Manager,54,17130.333333333332,17545.5
+Research & Development,Research Director,80,16033.55,16510.0
+Research & Development,Healthcare Representative,131,7528.763358778626,6811.0
+Research & Development,Manufacturing Director,145,7295.137931034483,6447.0
+Research & Development,Research Scientist,292,3239.972602739726,2887.5
+Research & Development,Laboratory Technician,259,3237.169884169884,2886.0
+Sales,Manager,37,16986.972972972973,17048.0
+Sales,Sales Executive,326,6924.2791411042945,6231.0
+Sales,Sales Representative,83,2626.0,2579.0

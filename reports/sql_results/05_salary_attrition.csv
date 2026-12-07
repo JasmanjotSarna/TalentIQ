@@ -1,0 +1,6 @@
+SalaryBand,employees,leavers,attrition_pct
+Under 3k,395,113.0,28.61
+3k–5.9k,519,66.0,12.72
+6k–9.9k,275,33.0,12.0
+10k–14.9k,148,20.0,13.51
+15k+,133,5.0,3.76

@@ -1,0 +1,12 @@
+__pycache__/
+node_modules/
+*.py[cod]
+.venv/
+.streamlit/secrets.toml
+data/processed/*
+data/exports/*
+!data/processed/.gitkeep
+!data/exports/.gitkeep
+*.duckdb.wal
+data/raw/*.csv
+output/

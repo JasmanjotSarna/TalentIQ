@@ -1,0 +1,93 @@
+{
+  "sql_file": "sql/analytics.sql",
+  "query_count": 11,
+  "queries": [
+    {
+      "query": 1,
+      "name": "workforce_kpis",
+      "rows": 1,
+      "columns": 12,
+      "result_csv": "reports/sql_results/01_workforce_kpis.csv"
+    },
+    {
+      "query": 2,
+      "name": "department_summary",
+      "rows": 3,
+      "columns": 7,
+      "result_csv": "reports/sql_results/02_department_summary.csv"
+    },
+    {
+      "query": 3,
+      "name": "job_role_summary",
+      "rows": 11,
+      "columns": 7,
+      "result_csv": "reports/sql_results/03_job_role_summary.csv"
+    },
+    {
+      "query": 4,
+      "name": "age_attrition",
+      "rows": 5,
+      "columns": 4,
+      "result_csv": "reports/sql_results/04_age_attrition.csv"
+    },
+    {
+      "query": 5,
+      "name": "salary_attrition",
+      "rows": 5,
+      "columns": 4,
+      "result_csv": "reports/sql_results/05_salary_attrition.csv"
+    },
+    {
+      "query": 6,
+      "name": "overtime_attrition",
+      "rows": 2,
+      "columns": 4,
+      "result_csv": "reports/sql_results/06_overtime_attrition.csv"
+    },
+    {
+      "query": 7,
+      "name": "satisfaction_attrition",
+      "rows": 16,
+      "columns": 5,
+      "result_csv": "reports/sql_results/07_satisfaction_attrition.csv"
+    },
+    {
+      "query": 8,
+      "name": "tenure_attrition",
+      "rows": 5,
+      "columns": 4,
+      "result_csv": "reports/sql_results/08_tenure_attrition.csv"
+    },
+    {
+      "query": 9,
+      "name": "income_by_attrition",
+      "rows": 2,
+      "columns": 6,
+      "result_csv": "reports/sql_results/09_income_by_attrition.csv"
+    },
+    {
+      "query": 10,
+      "name": "income_by_department_role",
+      "rows": 11,
+      "columns": 5,
+      "result_csv": "reports/sql_results/10_income_by_department_role.csv"
+    },
+    {
+      "query": 11,
+      "name": "career_performance",
+      "rows": 10,
+      "columns": 8,
+      "result_csv": "reports/sql_results/11_career_performance.csv"
+    }
+  ],
+  "executed": true,
+  "reconciliation": {
+    "employees": 1470,
+    "attrition": 237,
+    "retained": 1233,
+    "attrition_rate": 0.16122448979591836,
+    "average_income": 6502.931292517007,
+    "median_income": 4919.0,
+    "python_match": true
+  }
+}

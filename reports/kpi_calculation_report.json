@@ -1,0 +1,17 @@
+{
+  "total_employees": 1470,
+  "attrition_count": 237,
+  "retained_employees": 1233,
+  "attrition_rate": 0.16122448979591836,
+  "retention_rate": 0.8387755102040816,
+  "average_monthly_income": 6502.931292517007,
+  "median_monthly_income": 4919.0,
+  "minimum_income": 1009,
+  "maximum_income": 19999,
+  "average_age": 36.923809523809524,
+  "average_tenure": 7.0081632653061225,
+  "average_job_satisfaction": 2.7285714285714286,
+  "average_environment_satisfaction": 2.721768707482993,
+  "average_years_in_role": 4.229251700680272,
+  "overtime_rate": 0.2829931972789116
+}
