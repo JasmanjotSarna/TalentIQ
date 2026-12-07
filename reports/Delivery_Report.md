@@ -10,7 +10,7 @@ ETL profiling: 1,470 input rows and 35 source columns; zero missing cells and du
 
 ## Delivery
 
-Package: `output/TalentIQ_Final.zip`. Screenshots: `screenshots/`. GitHub publication and external deployment were not performed; there is no published repository or live deployment URL.
+Package: `output/TalentIQ_Final.zip`. Screenshots: `screenshots/`. Published to [JasmanjotSarna/TalentIQ](https://github.com/JasmanjotSarna/TalentIQ) on branch `main` (initial build commit `5f2b2eb13cf1b03e6c2266c9c757cc9d55936a70`). No live deployment was performed.
 
 ## Known limitations
 
